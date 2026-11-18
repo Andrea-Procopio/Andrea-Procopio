@@ -1,5 +1,4 @@
-PhD @MIT, Fellow @Harvard
-Co-founder of BAINSA
+PhD @MIT | Fellow @Harvard | Co-founder of BAINSA
 
 <!---
 Andrea-Procopio/Andrea-Procopio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
